@@ -1,4 +1,4 @@
-# bug-free-bassoon
+# workbuddy-workspace
 
 王贤德的 WorkBuddy 工作区仓库。
 
